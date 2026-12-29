@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instantes Naturales | Galería fotográfica</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip" href="#coleccion">Ir a la colección</a>
+    <header>
+        <span class="brand">Instantes Naturales</span>
+        <button id="tema" type="button" aria-pressed="false">Modo oscuro</button>
+    </header>
+    <main>
+        <div class="intro">
+            <div>
+                <p class="eyebrow">UNA PAUSA PARA MIRAR</p>
+                <h1>La naturaleza, de cerca.</h1>
+            </div>
+            <p>Seis paisajes para descubrir sin prisa. Explora las fotos con el ratón, el teclado o tocando la pantalla.</p>
+        </div>
+        <div class="viewer">
+            <div id="image" role="status" aria-live="polite" aria-atomic="true">Selecciona una fotografía para verla aquí.</div>
+            <button id="restablecer" type="button">Restablecer imagen</button>
+        </div>
+        <section aria-labelledby="coleccion">
+            <div class="collection-head">
+                <div>
+                    <h2 id="coleccion">Explora la colección</h2>
+                    <p>Usa Tab o las flechas para recorrer las fotografías.</p>
+                </div>
+                <div class="filter">
+                    <label for="categoria">Filtrar paisajes</label>
+                    <select id="categoria">
+                        <option value="todos">Todos</option>
+                        <option value="tierra">Tierra</option>
+                        <option value="agua">Agua</option>
+                    </select>
+                </div>
+            </div>
+            <p id="resultado" role="status">6 fotografías disponibles.</p>
+            <div class="gallery">
+                <figure data-categoria="tierra">
+                    <button class="photo" type="button" aria-pressed="false">
+                        <img class="preview" src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1200&amp;q=80" alt="Pinos verdes al pie de una pared de roca iluminada por el sol." width="1200" height="800">
+                    </button>
+                    <figcaption><span>01</span> Bosque</figcaption>
+                </figure>
+                <figure data-categoria="tierra">
+                    <button class="photo" type="button" aria-pressed="false">
+                        <img class="preview" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&amp;q=80" alt="Cordillera bajo nubes blancas y un valle con pinos en primer plano." width="1200" height="800">
+                    </button>
+                    <figcaption><span>02</span> Montañas</figcaption>
+                </figure>
+                <figure data-categoria="agua">
+                    <button class="photo" type="button" aria-pressed="false">
+                        <img class="preview" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&amp;q=80" alt="Cabaña de madera junto a un lago que refleja las montañas." width="1200" height="800">
+                    </button>
+                    <figcaption><span>03</span> Lago</figcaption>
+                </figure>
+                <figure data-categoria="agua">
+                    <button class="photo" type="button" aria-pressed="false">
+                        <img class="preview" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&amp;q=80" alt="Olas turquesas sobre una playa de arena al atardecer." width="1200" height="800">
+                    </button>
+                    <figcaption><span>04</span> Mar</figcaption>
+                </figure>
+                <figure data-categoria="tierra">
+                    <button class="photo" type="button" aria-pressed="false">
+                        <img class="preview" src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1200&amp;q=80" alt="Mesetas de roca rojiza en un desierto bajo el cielo azul." width="1200" height="800">
+                    </button>
+                    <figcaption><span>05</span> Desierto</figcaption>
+                </figure>
+                <figure data-categoria="agua">
+                    <button class="photo" type="button" aria-pressed="false">
+                        <img class="preview" src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1200&amp;q=80" alt="Cascada de varios saltos entre vegetación verde y rocas." width="1200" height="800">
+                    </button>
+                    <figcaption><span>06</span> Cascada</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Fotografías de <a href="https://unsplash.com/">Unsplash</a>.</p>
+        <p>Proyecto final de desarrollo web</p>
+    </footer>
+</body>
+</html>
